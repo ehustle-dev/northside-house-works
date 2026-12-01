@@ -49,10 +49,11 @@ document.querySelectorAll("[data-year]").forEach((el) => {
   el.textContent = String(new Date().getFullYear());
 });
 
-const form = document.querySelector("form[name='contact']");
-const status = document.querySelector(".form-status");
+const forms = document.querySelectorAll("form[name='contact'], form[name='hero-quote']");
 
-if (form) {
+forms.forEach((form) => {
+  const status = form.querySelector(".form-status");
+
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     if (status) {
@@ -73,15 +74,15 @@ if (form) {
 
       form.reset();
       if (status) {
-        status.textContent = "Thanks - we’ll get back to you soon.";
+        status.textContent = "Thanks - we'll get back to you soon.";
         status.className = "form-status ok";
       }
     } catch {
       if (status) {
         status.textContent =
-          "Couldn’t send right now. Call 0413 161 918 or email northsidehousework@gmail.com.";
+          "Couldn't send right now. Call 0488 201 774 or email hello@braemoves.com.au.";
         status.className = "form-status err";
       }
     }
   });
-}
+});
