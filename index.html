@@ -3,18 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Northside House Works | Handyman &amp; Maintenance North Brisbane</title>
+    <title>Brae Moves | Local &amp; Interstate Moving</title>
     <meta
       name="description"
-      content="Friendly handyman, repairs, maintenance and installations across North Brisbane. Licensed and insured, free quotes, workmanship guarantee. Open 7 days."
+      content="Professional local and interstate moves with careful packing, furniture handling and clear quotes. Brae Moves - fast, reliable relocating done right."
     />
     <link rel="icon" href="./images/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
   </head>
-  <body>
+  <body class="home">
     <header class="site-header">
       <div class="header-inner">
-        <a href="./" aria-label="Northside House Works home">
-          <img class="brand-logo" src="./images/logo.png" alt="Northside House Works" width="220" height="90" />
+        <a href="./" aria-label="Brae Moves home">
+          <img class="brand-logo" src="./images/logo.png" alt="Brae Moves" width="220" height="90" />
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
           <span></span><span></span><span></span>
@@ -22,28 +29,73 @@
         <nav class="nav" id="site-nav" aria-label="Primary">
           <a href="./" aria-current="page">Home</a>
           <a href="./services.html">Services</a>
-          <a href="./contact.html">Contact Us</a>
+          <a href="./about.html">About</a>
+          <a href="./contact.html">Contact</a>
         </nav>
-        <a class="header-phone" href="tel:0413161918">0413 161 918</a>
+        <a class="header-phone" href="tel:0488201774">0488 201 774</a>
       </div>
     </header>
 
     <main>
       <section class="hero">
         <div class="hero-media" aria-hidden="true">
-          <img src="./images/hero-handyman.jpg" alt="" width="1600" height="1067" fetchpriority="high" />
+          <img src="./images/hero-moving.jpg" alt="" width="1600" height="900" fetchpriority="high" />
           <div class="hero-shade"></div>
         </div>
         <div class="hero-content">
-          <img class="hero-logo" src="./images/logo.png" alt="Northside House Works" width="360" height="150" />
-          <h1>Home jobs done right, with a smile.</h1>
-          <p>
-            Repairs, maintenance and installations across North Brisbane - locally owned, licensed and insured,
-            with free quotes and a workmanship guarantee.
-          </p>
-          <div class="btn-group">
-            <a class="btn btn-primary" href="./contact.html">Free quote</a>
-            <a class="btn btn-ghost" href="tel:0413161918">Call 0413 161 918</a>
+          <div class="hero-copy">
+            <h1>Moves that feel organised, not overwhelming.</h1>
+            <p>
+              Local and interstate relocating with careful packing, protected furniture and a crew that shows up on
+              time - so you can focus on the new place.
+            </p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="./contact.html">Get a free quote</a>
+              <a class="btn btn-ghost" href="tel:0488201774">Call 0488 201 774</a>
+            </div>
+          </div>
+
+          <div class="hero-form">
+            <h2>Quick quote</h2>
+            <p>Tell us the basics and we'll come back with clear pricing.</p>
+            <form class="form" name="hero-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="hero-quote" />
+              <p class="sr-only">
+                <label>Don't fill this out: <input name="bot-field" /></label>
+              </p>
+              <div class="form-row two">
+                <div class="field">
+                  <label for="hero-name">Name</label>
+                  <input id="hero-name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="hero-phone">Phone</label>
+                  <input id="hero-phone" name="phone" type="tel" autocomplete="tel" required />
+                </div>
+              </div>
+              <div class="form-row two">
+                <div class="field">
+                  <label for="hero-from">From suburb</label>
+                  <input id="hero-from" name="from" type="text" placeholder="e.g. Chermside" required />
+                </div>
+                <div class="field">
+                  <label for="hero-to">To suburb</label>
+                  <input id="hero-to" name="to" type="text" placeholder="e.g. Southport" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="hero-service">Move type</label>
+                <select id="hero-service" name="service">
+                  <option value="Local move">Local move</option>
+                  <option value="Interstate move">Interstate move</option>
+                  <option value="Packing">Packing help</option>
+                  <option value="Furniture only">Furniture only</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" type="submit">Request quote</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
           </div>
         </div>
       </section>
@@ -51,20 +103,20 @@
       <section class="section-tight">
         <div class="container trust-row">
           <article class="trust-card reveal">
-            <h3>Licensed &amp; insured</h3>
-            <p>Peace of mind on every job.</p>
+            <h3>Careful handling</h3>
+            <p>Blankets, wrap and proper lift technique on every job.</p>
           </article>
           <article class="trust-card reveal">
-            <h3>Locally owned</h3>
-            <p>North Brisbane neighbours helping neighbours.</p>
+            <h3>On-time crews</h3>
+            <p>Clear arrival windows and updates as we go.</p>
           </article>
           <article class="trust-card reveal">
             <h3>Free quotes</h3>
-            <p>Clear pricing before we start.</p>
+            <p>Honest pricing before anything is booked.</p>
           </article>
           <article class="trust-card reveal">
-            <h3>Workmanship guarantee</h3>
-            <p>We stand behind the finish.</p>
+            <h3>Local &amp; interstate</h3>
+            <p>Same reliable standard near or far.</p>
           </article>
         </div>
       </section>
@@ -72,68 +124,87 @@
       <section class="section">
         <div class="container split">
           <div class="reveal">
-            <p class="eyebrow">What we do</p>
-            <h2 class="section-title">Handyman help that feels easy.</h2>
+            <h2 class="section-title">Full-service relocating, without the chaos.</h2>
             <p class="section-lead">
-              From small fixes to ongoing maintenance and new installations - we keep Northside homes running
-              smoothly, seven days a week.
+              From studio apartments to family homes - we pack, protect, load and deliver so your belongings arrive
+              the way they left.
             </p>
             <div class="feature-grid">
               <article class="feature">
-                <h3>Repairs</h3>
-                <p>Doors, fixtures, leaks, damage and the “one day” list that never ends.</p>
+                <h3>Local moves</h3>
+                <p>Same-day and weekend shifts across Brisbane and surrounds.</p>
               </article>
               <article class="feature">
-                <h3>Maintenance</h3>
-                <p>Preventative care so little issues don’t become big bills.</p>
+                <h3>Interstate</h3>
+                <p>Longer hauls planned with secure loading and clear ETAs.</p>
               </article>
               <article class="feature">
-                <h3>Installations</h3>
-                <p>Shelving, fittings, hardware and practical upgrades fitted properly.</p>
+                <h3>Packing</h3>
+                <p>Full or partial packing with materials that actually protect.</p>
               </article>
               <article class="feature">
-                <h3>Quotes</h3>
-                <p>Honest advice and free quotes - call or send a message anytime.</p>
+                <h3>Furniture</h3>
+                <p>Single-item lifts, apartment moves and careful stair work.</p>
               </article>
             </div>
             <div class="btn-group" style="margin-top: 1.5rem">
-              <a class="btn btn-navy" href="./services.html">See services</a>
+              <a class="btn btn-dark" href="./services.html">See services</a>
               <a class="btn btn-outline" href="./contact.html">Request a quote</a>
             </div>
           </div>
           <div class="media-frame reveal">
             <img
-              src="./images/repairs.jpg"
-              alt="Handyman tools ready for home repairs"
+              src="./images/local-moves.jpg"
+              alt="Movers loading wrapped furniture into a van"
               width="1200"
               height="800"
               loading="lazy"
             />
-            <span class="badge">5-10 years experience</span>
+            <span class="badge">Professional crews</span>
           </div>
         </div>
       </section>
 
       <section class="section area-band">
+        <div class="container">
+          <h2 class="section-title">Three simple steps to moving day.</h2>
+          <p class="section-lead">No guesswork - we keep the plan clear from quote to unload.</p>
+          <div class="steps">
+            <article class="step reveal">
+              <h3>Tell us the move</h3>
+              <p>Share suburbs, date and roughly what you're moving - photos help.</p>
+            </article>
+            <article class="step reveal">
+              <h3>Get a clear quote</h3>
+              <p>We confirm crew size, truck and timing with transparent pricing.</p>
+            </article>
+            <article class="step reveal">
+              <h3>We get it done</h3>
+              <p>Pack, load, transport and place items where you want them.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
         <div class="container split reverse">
           <div class="reveal">
-            <p class="eyebrow">Service area</p>
-            <h2 class="section-title">Proudly North Brisbane.</h2>
+            <h2 class="section-title">Brisbane locals who go the distance.</h2>
             <p class="section-lead">
-              We travel up to 50&nbsp;km across the northside - handy for busy households that need reliable help
-              without the runaround.
+              Based in South East Queensland and ready for local jobs or interstate runs - wherever the next chapter
+              is.
             </p>
             <ul class="area-list">
-              <li>North Brisbane</li>
-              <li>Up to 50 km</li>
-              <li>Open 7 days</li>
-              <li>Mobile service</li>
+              <li>Brisbane</li>
+              <li>Gold Coast</li>
+              <li>Sunshine Coast</li>
+              <li>Interstate</li>
             </ul>
           </div>
           <div class="media-frame reveal">
             <img
-              src="./images/maintenance.jpg"
-              alt="Home maintenance work in progress"
+              src="./images/interstate.jpg"
+              alt="Moving truck on an Australian highway"
               width="1200"
               height="800"
               loading="lazy"
@@ -146,11 +217,11 @@
       <section class="section-tight cta-band">
         <div class="container">
           <div>
-            <h2>Need a hand around the house?</h2>
-            <p>Free quotes by phone or form - available seven days.</p>
+            <h2>Ready when you are.</h2>
+            <p>Free quotes by phone or form - local or interstate.</p>
           </div>
           <div class="btn-group">
-            <a class="btn btn-primary" href="tel:0413161918">0413 161 918</a>
+            <a class="btn btn-primary" href="tel:0488201774">0488 201 774</a>
             <a class="btn btn-ghost" href="./contact.html">Contact form</a>
           </div>
         </div>
@@ -161,30 +232,31 @@
       <div class="container footer-grid">
         <div>
           <div class="footer-logo">
-            <img src="./images/logo.png" alt="Northside House Works" width="200" height="80" />
+            <img src="./images/logo.png" alt="Brae Moves" width="200" height="80" />
           </div>
-          <p>Friendly handyman &amp; maintenance for North Brisbane homes.</p>
+          <p>Local and interstate moving with careful crews and clear quotes.</p>
         </div>
         <div>
           <h3>Pages</h3>
           <div class="footer-links">
             <a href="./">Home</a>
             <a href="./services.html">Services</a>
-            <a href="./contact.html">Contact Us</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
           </div>
         </div>
         <div>
           <h3>Contact</h3>
           <div class="footer-contact">
-            <a href="tel:0413161918">0413 161 918</a>
-            <a href="mailto:northsidehousework@gmail.com">northsidehousework@gmail.com</a>
-            <span>Open 7 days · Free quotes</span>
+            <a href="tel:0488201774">0488 201 774</a>
+            <a href="mailto:hello@braemoves.com.au">hello@braemoves.com.au</a>
+            <span>Free quotes · Local &amp; interstate</span>
           </div>
         </div>
       </div>
       <div class="container footer-bottom">
-        <span>© <span data-year></span> Northside House Works</span>
-        <span>Licensed &amp; insured</span>
+        <span>© <span data-year></span> Brae Moves</span>
+        <span>Moving done properly</span>
       </div>
     </footer>
 
