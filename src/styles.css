@@ -336,27 +336,6 @@ body.home .site-header:not(.is-scrolled) .brand-logo {
   margin-inline: auto;
 }
 
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--blue);
-  margin-bottom: 0.75rem;
-}
-
-.eyebrow::before {
-  content: "";
-  width: 0.65rem;
-  height: 0.65rem;
-  border-radius: 50%;
-  background: var(--blue);
-}
-
 .section-title {
   font-family: var(--font-display);
   font-weight: 800;
@@ -669,15 +648,6 @@ body.home .site-header:not(.is-scrolled) .brand-logo {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 1.4rem 1.25rem;
-}
-
-.step-num {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-style: italic;
-  color: var(--blue);
-  font-size: 1.35rem;
-  margin-bottom: 0.55rem;
 }
 
 .step h3 {
